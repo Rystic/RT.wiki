@@ -1,6 +1,6 @@
 Derelict Palace
 Fortified Palace
-Opulant Bathes
+Overgrown Bathes
 Royal Mausoleum
 Harem
 
@@ -24,36 +24,50 @@ Warning Posts/Message Posts
 Buried Prison/Sunken Building
 Glimmering Pit/Gilding Pit
 Slaughterhouse
+Breached Tunnel
 
 
 Among the bones and waste, the Obelisk stood silent. Glaring at it filled me with a deep anger, although I couldn't understand why.
 
-No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I began to cry.
+No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I 
 
-There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
+began to cry.
 
-Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
+There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to 
 
-No effort was made to hide my elation when we first explored the Library. The truth of what happened so long ago, spilled out over ancient texts. We combed the building and took everything we could find, and began our work translating.
+cough violently.
 
-Carefully, we navigated the labyrinth of broken traps and spiked walls that barricaded the perimeter of the Palace. Whoever dwelled within had created a brutal defense. What were they so afraid of?
+Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of 
 
-Decay had made its home in this place, seen in filth-encrusted tiles to knobless shattered doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
 
-Staring at the ceiling, I felt helpless. The cosmos, chiseled above me, was displayed far beyond our own solar system. My mind lagged behind as I walked across the room, leaving the facade of our galaxy and wandering into space unknown. 
+No effort was made to hide my elation when we first explored the Library. The truth of what happened so long ago, spilled out over ancient texts. We combed 
+
+the building and took everything we could find, and began our work translating.
+
+Carefully, we navigated the labyrinth of broken traps and spiked walls that barricaded the perimeter of the Palace. Whoever dwelled within had created a 
+
+brutal defense. What were they so afraid of?
+
+Decay had made its home in this place, seen in filth-encrusted tiles to knobless shattered doors. It was only after exploring that we found the grotesque, 
+
+golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+
+Staring at the ceiling, I felt helpless. The cosmos, chiseled above me, was displayed far beyond our own solar system. My mind lagged behind as I walked 
+
+across the room, leaving the facade of our galaxy and wandering into space unknown. 
 
 Alien
 ----
-Any Absolute Bizarre Majority equal to 1, where the Temple does not exist.
-Absolute Bizarre Majority equal to 2, where The Engine exists.
-Any Absolute Bizarre Majority greater than or equal to 3.
-Parity with six common tiles, where the Engine exists, OR neither the Bathes or Harem exist.
+Any Bizarre Majority where at least four common tiles exist, but fewer than three Obelisks exist.
+Absolute Bizarre Majority equal to 2, where the Planetarium and Engine both exist.
+Absolute Bizarre Majority equal to or greater than 3.
+Parity with six common tiles, where the Engine exists OR neither the Bathes or Harem exist.
 
 Prophet
 ----
-Any Absolute Bizarre Majority equal to 1, where the Temple exists.
-Absolute Bizarre Majority equal to 2, where three Obelisks exist but the Planetarium and Engine don't.
-Absolute Bizarre Majority equal to 2, where the Planetarium exists but the Engine doesn't.
+Absolute Bizarre Majority equal to 1, where at least two Royal tiles exist, and exactly two Obelisks exist.
+Absolute Bizarre Majority less than 3, where three Obelisks exist.
 Parity with no common tiles, where the Bathes and Harem don't both exist.
 Parity with two common tiles, where three Obelisks exist, but the Bathes and Harem don't both exist.
 
@@ -71,15 +85,18 @@ Absolute Royal Majority equal to 1, where the Derelict Palace and Fortified Pala
 Parity with no common tiles, where the Bathes and Harem exist.
 Parity with two common tiles, where the Bathes and Harem exist.
 Parity with four common tiles, where the Derelict Palace and Fortified Palace don't both exist.
-Parity with six common tiles, where either the Bathes or Harem exist but and the Engine doesn't exist.
+Parity with six common tiles, where either the Bathes or Harem exist, and the Engine doesn't exist.
 
 
-Abandon Homes
-Tomb
-Barracks
-Library
-Apothecary - was used to make numbness drug
-Temple
+Revolution
+----
+
+Plague
+----
+Any Royal Majority where the Apothecary exists.
+
+Exodus
+----
 
 Engine
 ----
@@ -89,6 +106,13 @@ Any Absolute Bizarre Majority over 3 where the Engine exists.
 Parity with 2 common tiles, and the Library and Engine exist.
 Parity with 6 common tiles, where the Barracks doesn't exist, and the Bathes and Harem don't both exist.
 
+
+Abandon Homes
+Tomb
+Barracks
+Library
+Apothecary - was used to make numbness drug
+Temple
 
 
 Devoured
@@ -116,8 +140,9 @@ Historian  -> Roll three dice.
 Conspiracy -> If all three dice are odd, instant success (3d6).
 University -> Can add/subtract on rolls (3d6).
 Collector  -> Spend money equal to total roll value to succeed (3d6).
-Medical    -> 
+Medical    -> Roll two die, plus one for each completed research.
 Government -> 
+Contractor -> Copies one other digger owned by any player.
 
 CUSTODIAN
 -----
@@ -142,8 +167,12 @@ Network of human slaughterhouses, salt mines.
 STORY BREAKDOWN:
 ----
 
+
+
+
 The Prophet and his followers desecrate a temple, smashing depictions of their former gods.
 
+Alien worshippers began congregating at the Planetarium as their new temple.
 
 The Prophet has such a strong conviction in the aliens that after they treat him, he is cured of the psychological plague.
 
@@ -157,7 +186,9 @@ The Prophet leads his band of healthy survivors into the Spawling Tomb, to hide 
 
 The aliens, believing that the sick can be cured like the Prophet was, bring unhealthy survivors into the Engine to cure them.
 
-The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several oasises into the tunnels, flooding them. 
+The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several 
+
+oasises into the tunnels, flooding them. 
 
 The Prophet and his followers are killed in the flooding.
 
@@ -169,7 +200,9 @@ The Harem begins hunting survivors for sustenance.
 
 It's discovered the Prophet has died.
 
-The Exodus breaks apart, and splits into tribes. Some want to defend themselves from the Harem, the others want to recover the stolen bodies in the Mausoleum.
+The Exodus breaks apart, and splits into tribes. Some want to defend themselves from the Harem, the others want to recover the stolen bodies in the 
+
+Mausoleum.
 
 Without food or water, the King's followers and those that oppose them engage in a battle of attrition with no survivors.
 
@@ -187,4 +220,6 @@ The King, with his diseased mind, wanders deep into the tunnels to find more cor
 
 The aliens, locked away in the Engine, are unable to find a cure (not knowing there's no actual disease to cure), and eventually die off.
 
-Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although still inflicted from the Pain, his treatment "surgically adjusts" his brain, allowing him to communicate mentally.
+Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although still inflicted 
+
+from the Pain, his treatment "surgically adjusts" his brain, allowing him to communicate mentally.

@@ -29,19 +29,33 @@ Breached Tunnel
 
 Among the bones and waste, the Obelisk stood silent. Glaring at it filled me with a deep anger, although I couldn't understand why.
 
-No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I began to cry.
+No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I 
 
-There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
+began to cry.
 
-Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
+There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough 
 
-I made no effort to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed the building and took everything we could find, and headed home to begin our work.
+violently.
 
-Carefully, we navigated the labyrinth of spiked walls and broken traps that barricaded the perimeter of the Palace. Whoever dwelled within had created a brutal defense. What were they so afraid of?
+Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of 
 
-Decay had made its home in this place, from filth-encrusted tiles to knobless, shattered doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
 
-Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across the room, leaving the facade of our galaxy and wandering into space unknown.
+I made no effort to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed 
+
+the building and took everything we could find, and headed home to begin our work.
+
+Carefully, we navigated the labyrinth of spiked walls and broken traps that barricaded the perimeter of the Palace. Whoever dwelled within had created a 
+
+brutal defense. What were they so afraid of?
+
+Decay had made its home in this place, from filth-encrusted tiles to knobless, shattered doors. It was only after exploring that we found the grotesque, 
+
+golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+
+Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across 
+
+the room, leaving the facade of our galaxy and wandering into space unknown.
 
 
 two palaces --> revolution
@@ -62,26 +76,32 @@ Absolute Bizarre Majority equal to or greater than 3.
 Prophet
 ----
 Absolute Bizarre Majority equal to 1, where at least two Royal tiles exist, and exactly two Obelisks exist.
-Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, and either (or both) the Black Obelisk exists or the Pearlescent Obelisk exists.
+Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, and at least one Obelisk exists, but the Moss Obelisk does not exist.
 Absolute Bizarre Majority less than 3, where three Obelisks exist.
 
 
 King
 ----
 Absolute Royal Majority equal to 1, where both Palaces exist.
-Absolute Royal Majority equal to 2, where the Derelict Palace exists, the Harem exists, and the Pearlescent Obelisk exists.
-Absolute Royal Majority equal to 2, where the Fortified Palace exists, the Royal Mausoleum exists, and the Black Obelisk exists.
-Absolute Royal Majority equal to 3, where exactly two Obelisks exist.
+Absolute Royal Majority equal to 1, where only one Palace exists, and at least one Obelisk exists, but the Moss Obelisk does not exist.
+Absolute Royal Majority equal to 2, where Derelict Palace exists, but the Bathes don't exist.
+Absolute Royal Majority equal to 2, where the Fortified Palace and Royal Mausoleum exist, but the Harem doesn't exist.
+Absolute Royal Majority equal to 2, where the Fortified Palace, Derelict Palace, and Royal Mausoleum all exist.
+Absolute Royal Majority equal to 3, where both Palaces exist.
+
 
 Queen
 ----
-Absolute Royal Majority equal to 1, where no Palaces exist.
-Absolute Royal Majority equal to 2, where the Derelict Palace exists, the Bathes exists, and the Moss Obelisk is the only Obelisk that exists.
-Absolute Royal Majority equal to or greater than 3, where the Bathes and Harem both exist, and at most one Obelisk exists.
+Any Royal Majority where no Palaces exist.
+Absolute Royal Majority equal to 1, where only one Palace exists, and either no Obelisks exist or the Moss Obelisk exists.
+Absolute Royal Majority equal to 2, where the Harem exists, but the Derelict Palace does not exist.
+Absolute Royal Majority equal to 2, where Derelict Palace and Bathes both exist, but the Fortified Palace and Royal Mausoleum don't both exist.
+Absolute Royal Majority equal to 3, where only one Palace exists.
+Absolute Royal Majority equal to or greater than 4.
+ 
+h - dp - rm - fp - B - B - C - C
 
-
-
-
+bathes - fp - dp
 
 Absolute Royal Majority equal to 1 where the Bathes exist and exactly one Palace exists.
 Absolute Royal Majority equal to 2 where neither Palace exists.
@@ -276,7 +296,9 @@ The Prophet leads his band of healthy survivors into the Spawling Tomb, to hide 
 
 The aliens, believing that the sick can be cured like the Prophet was, bring unhealthy survivors into the Engine to cure them.
 
-The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several oasises into the tunnels, flooding them. 
+The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several oasises 
+
+into the tunnels, flooding them. 
 
 The Prophet and his followers are killed in the flooding.
 
@@ -288,7 +310,9 @@ The Harem begins hunting survivors for sustenance.
 
 It's discovered the Prophet has died.
 
-The Exodus breaks apart, and splits into tribes. Some want to defend themselves from the Harem, the others want to recover the stolen bodies in the Mausoleum.
+The Exodus breaks apart, and splits into tribes. Some want to defend themselves from the Harem, the others want to recover the stolen bodies in the 
+
+Mausoleum.
 
 Without food or water, the King's followers and those that oppose them engage in a battle of attrition with no survivors.
 
@@ -300,10 +324,16 @@ Quickly running out of a means to paralyze their victims, the Harem starts using
 
 The remaining tribes in the region are picked off one-by-one by the Harem.
 
-The members of the Harem discover the Royal Mausoleum is full of bodies. They devour these, but the rot causes another outbreak of the plague, wiping them out entirely.
+The members of the Harem discover the Royal Mausoleum is full of bodies. They devour these, but the rot causes another outbreak of the plague, wiping them 
 
-The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep into the Sprawling Tomb to reclaim his corpses, and finds the aliens. He is added to the collection of the sick.
+out entirely.
+
+The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep into the Sprawling Tomb to reclaim his corpses, and finds the aliens. He is 
+
+added to the collection of the sick.
 
 The aliens, locked away in the Engine, are unable to find a cure (not knowing there's no actual disease to cure), and eventually die off.
 
-Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although still inflicted from the Pain, his treatment surgically adjusted his brain, allowing him to communicate mentally.
+Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although still inflicted 
+
+from the Pain, his treatment surgically adjusted his brain, allowing him to communicate mentally.

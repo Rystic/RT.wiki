@@ -6,9 +6,9 @@ Harem
 
 The Engine
 Planetarium
-Obelisk
-Obelisk
-Obelisk
+Black Obelisk
+Unearthly Statues (Pearlescent Obelisk)
+Luminous Garden (Moss Obelisk)
 
 Abandon Homes
 Make-shift Barracks
@@ -25,6 +25,11 @@ Buried Prison/Sunken Building
 Glimmering Pit/Gilding Pit
 Slaughterhouse
 Breached Tunnel
+Worn Statues
+Sculptor's Studio
+
+Current Events:
+
 
 
 Among the bones and waste, the Obelisk stood silent. Glaring at it filled me with a deep anger, although I couldn't understand why.
@@ -33,17 +38,21 @@ No beauty in the desert could match the perfection of the white Obelisk. I didn'
 
 There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
 
+A soft glow emanated from the somehow living flowers of the garden. Still, there was a primal fear screaming at me to stay away. My resolve gave way to my instincts, and I fled. I began to cough violently.
+
+What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to be found in things so... inhuman. After time, my disgust became jealously for such horrifying talent. My eyes welled up, and I began to cry.
+
 Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
 
 No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed the building and took everything we could find, and headed home to begin our work.
 
-Carefully, we navigated the labyrinth of barbed walls and worn traps that barricaded the perimeter of the Palace. Whoever dwelled within had created a brutal defense. What were they so afraid of?
+Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the Palace. Whoever dwelled within had created a brutal defense. What were they so afraid of?
 
-Decay had made its home in this place, lurking in filth-encrusted tiles and knobless, shattered doors. It was only after exploring that we found the grotesque golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+Decay had made its home in this place, lurking in filth-encrusted tiles and knobless, shattered doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
-Staring at the ceiling, I felt helpless. The cosmos carved above had been mapped far beyond our own solar system. My mind lagged behind as I walked across the room, leaving the facade of our galaxy and wandering into space unknown.
+Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across the room, leaving the facade of our galaxy and wandering into space unknown.
 
-We had a difficult time settling on whether or not the tomb was man-made.
+Courage pushed us downward through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had flooded the lower caverns, and waterlogged corpses that had bubbled to the surface.
 
 two palaces --> revolution
 mausoleum/bathes --> plague
@@ -69,32 +78,35 @@ Absolute Bizarre Majority less than 3, where three Obelisks exist.
 
 Otherworldly Being (NEW)
 ----
-Any Bizarre Majority where at least four Common tiles exist.
-Absolute Bizarre Majority equal to 1, where the Planetarium does not exist.
+Bizarre Majority equal to 1, where the Luminous Garden exists and the Harem exists.
 
 Prophet (NEW)
 ----
-Absolute Bizarre Majority equal to 1, where the Engine doesn't exist, and at least two Royal tiles exist.
-Absolute Bizarre Majority equal to 2, where the Moss Obelisk exists and the Harem exists.
+Bizarre Majority equal to 1, where the Black Obelisk exists
 
 King (CURRENT)
 ----
 Absolute Royal Majority equal to 1, where both Palaces exist.
-Absolute Royal Majority equal to 1, where only one Palace exists, and at least one Obelisk exists, but the Moss Obelisk does not exist.
+Absolute Royal Majority equal to 1, where only one Palace exists, and the Royal Mausoleum exists, and of the Luminous Garden, Unearthly Statues, and Black Obelisk, none exist.
+Absolute Royal Majority equal to 1, where only one Palace exists, either the Black Obelisk exists or Unearthly Statues exist, but the Luminous Garden does not exist.
 Absolute Royal Majority equal to 2, where Derelict Palace exists, but the Bathes don't exist.
 Absolute Royal Majority equal to 2, where the Fortified Palace and Royal Mausoleum exist, but the Harem doesn't exist.
 Absolute Royal Majority equal to 2, where the Fortified Palace, Derelict Palace, and Royal Mausoleum all exist.
-Absolute Royal Majority equal to 3, where both Palaces exist.
+Absolute Royal Majority equal to 3, where both Palaces exist and the Luminous Garden doesn't exist.
 
 
 Queen (CURRENT)
 ----
 Any Royal Majority where no Palaces exist.
-Absolute Royal Majority equal to 1, where only one Palace exists, and either no Obelisks exist or the Moss Obelisk exists.
+Absolute Royal Majority equal to 1, where only one Palace exists, and of the Luminous Garden, Unearthly Statues, Black Obelisk, and Royal Mausoleum, none exist.
+Absolute Royal Majority equal to 1, where only one Palace exists, and the Luminous Garden exists.
 Absolute Royal Majority equal to 2, where the Harem exists, but the Derelict Palace does not exist.
 Absolute Royal Majority equal to 2, where Derelict Palace and Bathes both exist, but the Fortified Palace and Royal Mausoleum don't both exist.
 Absolute Royal Majority equal to 3, where only one Palace exists.
+Absolute Royal Majority equal to 3, where the Luminous Garden exists.
 Absolute Royal Majority equal to or greater than 4.
+
+FP - RM - En - C - C - C - C
  
 h - dp - rm - fp - B - B - C - C
 
@@ -231,18 +243,41 @@ Conspiracy Theorist -> Investigator
 
 Things a museum does
 -----
+Explore a location for artifacts.
+Solving ciphers.
+
+GAMEPLAY
+-----
+before a round:
+two players may exchange one artifact between themselves
+
+A round continues until no player has unused employees, or each player passes. (each unused employee +1 money?)
+A player's turn consists of using one type of employee for one type of action (eg, X number of explorers dig)
+For the most part, stacking employees should increase odds of success or improve reward.
+Full-grown employees should provide some sort of passive bonus, to reward diversity.
+If an action is taken, employees of the same type/experience level MUST participate.
+
+Whoever has the most influence in the pool gets to decide how money is spent (ie, becomes first player). Otherwise, if there is a tie, rotate control clockwise until it reaches someone tied for most influence.
+At the end of a round, 2 generic tiles are added to the board (max 20 rounds).
+
+employee cost = 1 + # of that employee type the player controls
+
+research
+artifacts have a difficulty level for research. Chance to succeed = 1d6 + # of participating researchers
 
 POSSIBLE MINI-PLOTS
 -----
+How the king's side of royalty kept statues and art, and regularly rotated new statues in.
+How the aliens created the Luminous Garden and Unearthly Statues to lure to the humans to them.
 King gilding people.
 Body theft.
 Prophet trying to communicate back to aliens.
 Desecrated holy sites and new alien monuments.
-Plants being harvested for numbness drug.
+Plants being harvested for numbness drug. (luminous garden plot?)
 Network of human slaughterhouses.
 Slave mines for salt.
 Aliens trying to teach commoners about where they came from.
-Unfinished alien architecture.
+Unfinished alien architecture. (does this make sense?)
 Queen's followers cannibalizing the bodies in the Mausoleum.
 What was the drug the Queen used? It was alcohol, and the first "plague" was actually just drunkenness.
 Torture chambers for the Prophet's inquisition (tortured aristocrats).
@@ -268,9 +303,6 @@ University plot: Thinking out
 STORY BREAKDOWN:
 ----
 
-The king visits the Pearlescent Obelisk. 
-
-
 The Prophet and his followers desecrate a temple, smashing depictions of their former gods.
 
 The Prophet tortures aristocrats and members of the religious caste he considers to be heretics. Their pain empowers the Black Obelisk.
@@ -280,6 +312,24 @@ A number of tortured aristocrats are consumed by the influence of the Obelisk, a
 Brainwashed aristocrats throw their wealth behind the inquisition.
 
 Alien worshippers began congregating at the Planetarium as their new temple.
+
+The King begins curtailing the violence, throwing the more violent of the Prophet's congregation into prison (of which would later become the Harem).
+
+--- meanwhile
+
+The aliens are horrified at the violence they've caused. They seek a means to undo it, but know very little about human psychology.
+
+The aliens see how humans congregate at the statues gardens in the (now) Derelict Palace. They assume statues provide some sense of comfort, and note how old statues are always being replaced with new ones.
+
+A plan is devised to create a new Communication Obelisk, and use the feelings of comfort to override the malice within the Black Obelisk.
+
+The Uneartly Statues are created by the aliens, with the Pearlescent Obelisk at the center.
+
+---
+
+Reacting to the new problem of disease, the aliens take the Prophet into the Engine, in an attempt to cure him. They use another healthy human to compare, since they have very little knowledge of human biology.
+
+Despite their best attempts, the aliens find no actual disease or any significant differences between the Prophet and the healthy subject. Both are released.
 
 The Prophet has such a strong conviction in the aliens that after they treat him, he is cured of the psychological plague.
 

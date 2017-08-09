@@ -255,15 +255,34 @@ A round continues until no player has unused employees, or each player passes. (
 A player's turn consists of using one type of employee for one type of action (eg, X number of explorers dig)
 For the most part, stacking employees should increase odds of success or improve reward.
 Full-grown employees should provide some sort of passive bonus, to reward diversity.
-If an action is taken, employees of the same type/experience level MUST participate.
+If an action is taken, employees of the same profession/rank MUST participate.
 
 Whoever has the most influence in the pool gets to decide how money is spent (ie, becomes first player). Otherwise, if there is a tie, rotate control clockwise until it reaches someone tied for most influence.
 At the end of a round, 2 generic tiles are added to the board (max 20 rounds).
 
+money
+-> exhibits
+-> researching when all research of that type is exhausted
+-> selling artifacts
+
 employee cost = 1 + # of that employee type the player controls
 
+dig
+starting dig number = # of participating explorers
+novice -> roll 2 dice
+veteran -> if all diggers participating are veteran or higher, roll 3 dice.
+
 research
+research artifacts or locations to get research pieces. can also trigger research events.
 artifacts have a difficulty level for research. Chance to succeed = 1d6 + # of participating researchers
+
+exhibit
+roll 1d6 + # of participating custodians. This is how many artifacts can be displayed (or the maximum money you can make?).
+One custodian is chosen to be the presenter.
+All passives from participating custodians apply.
+items cannot be in more than one set
+novice -> +1 per artifact
+veteran -> +1 per artifact, or +2 per artifact in a set of 3 or more.
 
 POSSIBLE MINI-PLOTS
 -----
@@ -303,6 +322,28 @@ University plot: Thinking out
 STORY BREAKDOWN:
 ----
 
+Deep in space, aliens observe life on Earth. For them, it is the first sign of life ever discovered off-planet.
+
+----
+
+The aliens land on Earth, away from human civilization. They burrow into the ground to avoid unwanted attention, and create the Engine as a base on-planet.
+
+Digging robots are used to drill a small network of tunnels to provide easy movement to human civilization with minimal time spent on the surface.
+
+----
+
+The Black Obelisk is constructed by the aliens, to overcome the language barrier. It is actually a communication device that transfers meaning/intent mentally, allowing communication without language. The aliens assume meaning/intent is enough because they underestimate how intelligent humans actually are.
+
+At first, the Black Obelisk seems to work, and humans react to what the aliens are trying to communicate.
+
+----
+
+The aliens feel the anger from the Black Obelisk feeding back into their minds. They are too afraid to shut it down, since they're not sure what it would do to the humans.
+
+For awhile, the aliens retreat back into the Engine.
+
+---- meanwhile
+
 The Prophet and his followers desecrate a temple, smashing depictions of their former gods.
 
 The Prophet tortures aristocrats and members of the religious caste he considers to be heretics. Their pain empowers the Black Obelisk.
@@ -313,7 +354,7 @@ Brainwashed aristocrats throw their wealth behind the inquisition.
 
 Alien worshippers began congregating at the Planetarium as their new temple.
 
-The King begins curtailing the violence, throwing the more violent of the Prophet's congregation into prison (of which would later become the Harem).
+The King begins curtailing the violence, throwing the more violent of the Prophet's congregation into a large prison (which would later become the Harem).
 
 --- meanwhile
 

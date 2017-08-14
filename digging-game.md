@@ -58,31 +58,22 @@ two palaces --> revolution
 mausoleum/bathes --> plague
 
 
-What am I saying here?
+What should I think about?
 
-If we see Obelisks, it's likely the Prophet. If we see a lot of alien architecture, it's the Otherworldly being.
-
-Otherworldly Being
-----
-Any Bizarre Majority where at least four common tiles exist, but fewer than three Obelisks exist.
-Absolute Bizarre Majority equal to 1, where the Moss Obelisk is the only Obelisk that exists.
-Absolute Bizarre Majority equal to 2, where the Engine and Planetarium exist, but fewer than three Obelisks exist.
-Absolute Bizarre Majority equal to or greater than 3.
-
-Prophet
-----
-Absolute Bizarre Majority equal to 1, where at least two Royal tiles exist, and exactly two Obelisks exist.
-Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, and at least one Obelisk exists, but the Moss Obelisk does not exist.
-Absolute Bizarre Majority less than 3, where three Obelisks exist.
+Black Obelisk is definitely a prophet location.
+Planetarium is neutral, but would lean prophet.
+Engine is overwhelmingly Aliens
+Aliens intervening is with the other two obelisks besides Black Obelisk, with specific royal tiles.
 
 
 Otherworldly Being (NEW)
 ----
-Bizarre Majority equal to 1, where the Luminous Garden exists and the Harem exists.
+Bizarre Majority equal to 1, where the Luminous Garden exists, and the Bathes exist.
+Bizarre Majority equal to 1, where the Unearthly Statues exist, and the Derelict Palace exists.
 
 Prophet (NEW)
 ----
-Bizarre Majority equal to 1, where the Black Obelisk exists
+Bizarre Majority equal to 1, where the Black Obelisk exists and the Planetarium exists, but the Engine doesn't exist.
 
 King (CURRENT)
 ----
@@ -105,6 +96,20 @@ Absolute Royal Majority equal to 2, where Derelict Palace and Bathes both exist,
 Absolute Royal Majority equal to 3, where only one Palace exists.
 Absolute Royal Majority equal to 3, where the Luminous Garden exists.
 Absolute Royal Majority equal to or greater than 4.
+
+Otherworldly Being
+----
+Any Bizarre Majority where at least four common tiles exist, but fewer than three Obelisks exist.
+Absolute Bizarre Majority equal to 1, where the Moss Obelisk is the only Obelisk that exists.
+Absolute Bizarre Majority equal to 2, where the Engine and Planetarium exist, but fewer than three Obelisks exist.
+Absolute Bizarre Majority equal to or greater than 3.
+
+Prophet
+----
+Absolute Bizarre Majority equal to 1, where at least two Royal tiles exist, and exactly two Obelisks exist.
+Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, and at least one Obelisk exists, but the Moss Obelisk does not exist.
+Absolute Bizarre Majority less than 3, where three Obelisks exist.
+
 
 FP - RM - En - C - C - C - C
  
@@ -197,14 +202,23 @@ Apothecary - was used to make numbness drug
 Temple
 
 
-Devoured
-Plundered
-Withered
-Extinction
-Splintered
-Abduction
-Hidden
-Leave
+Withered (king)
+Devoured (queen)
+Hidden (prophet)
+Leave (alien)
+
+Plundered (plague)
+Extinction (revolution)
+Splintered (exodus)
+Abduction (intervention)
+
+alien/exodus/leave ->
+alien/exodus/splintered -> aliens retreat from the surface and all their activity ceases.
+alien/intervention/leave ->
+alien/intervention/abduction -> aliens take the sick people into the engine to attempt to cure them
+
+prophet/intervention/abduction -> prophet is taken into the engine, and cured of his disease
+prophet/intervention/hidden ->
 
 
 Harem believed to be cursed.
@@ -249,13 +263,20 @@ Solving ciphers.
 GAMEPLAY
 -----
 before a round:
-two players may exchange one artifact between themselves
+unflip artifacts
+each player may move one artifact to the pool
+hire employees
 
-A round continues until no player has unused employees, or each player passes. (each unused employee +1 money?)
+A round continues until no player has unused employees, or each player passes.
 A player's turn consists of using one type of employee for one type of action (eg, X number of explorers dig)
 For the most part, stacking employees should increase odds of success or improve reward.
 Full-grown employees should provide some sort of passive bonus, to reward diversity.
 If an action is taken, employees of the same profession/rank MUST participate.
+When taking an action, employees of the lowest rank must be used first.
+Rank 1 can only participate with rank 1?
+Promoting after a free action is optional?
+
+After a successful action, one participating employee promotes. The chosen employee must be of the lowest rank participating.
 
 Whoever has the most influence in the pool gets to decide how money is spent (ie, becomes first player). Otherwise, if there is a tie, rotate control clockwise until it reaches someone tied for most influence.
 At the end of a round, 2 generic tiles are added to the board (max 20 rounds).
@@ -271,18 +292,24 @@ dig
 starting dig number = # of participating explorers
 novice -> roll 2 dice
 veteran -> if all diggers participating are veteran or higher, roll 3 dice.
+Exploration -> For each participating digger, draw one card from the artifact deck. Keep one and put the rest on the bottom. This is a free action. (discard disproven artifacts?)
 
 research
 research artifacts or locations to get research pieces. can also trigger research events.
-artifacts have a difficulty level for research. Chance to succeed = 1d6 + # of participating researchers
+artifacts have a difficulty level for research. roll 1d6 + # of participating researchers to beat difficulty level.
+research has three tiers: corners (rank 1), sides (rank 2), center (rank 3).
+if you already have all the research of a tier, you instead get money equal to the tier.
+Independent research -> difficultly 4, 10, 16, one research of rank 1, 2, or 3 (respectively). This is a free action.
+Flip over any artifact that has been researched this round.
+Having certain revelations discovered can give bonuses to research rolls.
 
-exhibit
-roll 1d6 + # of participating custodians. This is how many artifacts can be displayed (or the maximum money you can make?).
-One custodian is chosen to be the presenter.
-All passives from participating custodians apply.
-items cannot be in more than one set
-novice -> +1 per artifact
-veteran -> +1 per artifact, or +2 per artifact in a set of 3 or more.
+exhibit (this is a free action)
+artifacts can be displayed at a 1:1 ratio with the number of participating custodians.
+each artifact out of a set gives +1 money
+each artifact in a set gives whatever the set value is
+each participating custodian gives +1 money
+once an exhibit is finished, roll 2d6 (different depending on the museum?). If both are strictly less than the number of participating custodians, add one influence to the pool.
+Artifacts can only be displayed once a round. Flip over any used artifact.
 
 POSSIBLE MINI-PLOTS
 -----
@@ -318,6 +345,12 @@ After being healed, he became more level-headed, focusing on saving who he could
 
 Friends of Cratheman plot: Origins of Greed
 University plot: Thinking out
+
+Teams:
+Seekers of Truth (Conspiracy Theorist/Investigator)
+--> Mechanics include swapping non-Bizarre major locations with Bizarre ones.
+--> Researcher bonus related to # of existing bizarre major locations
+
 
 STORY BREAKDOWN:
 ----

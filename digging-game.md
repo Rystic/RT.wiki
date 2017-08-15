@@ -68,13 +68,15 @@ Aliens intervening is with the other two obelisks besides Black Obelisk, with sp
 
 Otherworldly Being (NEW)
 ----
-Any Bizarre Majority where at least four Common locations exist.
+Any Bizarre Majority where at least five Common locations exist, and the Black Obelisk doesn't exist.
 Bizarre Majority equal to 1, where the Luminous Garden exists, and the Bathes exist.
 Bizarre Majority equal to 1, where the Unearthly Statues exist, and the Derelict Palace exists.
+Bizarre Majority equal to 2, where the Engine exists, but the Planetarium and Black Obelisk don't both exist.
 
 Prophet (NEW)
 ----
 Bizarre Majority equal to 1, where the Black Obelisk exists and the Planetarium exists, but the Engine doesn't exist.
+Bizarre Majority equal to 2, where the Black Obelisk exists and the Derelict Palace exists.
 
 King (CURRENT)
 ----

@@ -8,7 +8,7 @@ The Engine
 Planetarium
 Black Obelisk
 Unearthly Statues (Pearlescent Obelisk)
-Luminous Garden (Moss Obelisk)
+Luminous Garden (Moss Obelisk) (Automated Garden?)
 
 Abandon Homes
 Make-shift Barracks
@@ -30,19 +30,30 @@ Sculptor's Studio
 
 Current Events:
 
+Explorer's logs
+
+*When* are they being written? Is it after the fact? Would someone mention they cried?
+
+Plot hook: all the obelisks cause emotions, but the pearlescent obelisk's crying goes unnoticed because the explorer didn't write about it.
 
 
+EXPLORER'S LOGS
+----
+
+(Black Obelisk)
 Among the bones and waste, the Obelisk stood silent. Glaring at it filled me with a deep anger, although I couldn't understand why.
 
-No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I began to cry.
+(Automated Garden)
+There was a primal fear screaming at me to stay away from the garden. The rusted grinding of still-living machinery could be heard far away, and the increasing loudness did nothing for my unease. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
 
-There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
+(Unearthly Statues)
+What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to be found in things so... inhuman. After time, my disgust became jealously for such horrifying talent.
 
-A soft glow emanated from the somehow living flowers of the garden. Still, there was a primal fear screaming at me to stay away. My resolve gave way to my instincts, and I fled. I began to cough violently.
-
-What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to be found in things so... inhuman. After time, my disgust became jealously for such horrifying talent. My eyes welled up, and I began to cry.
-
+(The Engine)
 Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
+
+(The Planetarium)
+Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across the room, leaving the facade of our galaxy and wandering into space unknown.
 
 No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed the building and took everything we could find, and headed home to begin our work.
 
@@ -50,9 +61,18 @@ Carefully, we navigated the labyrinth of worn traps and barbed walls that barric
 
 Decay had made its home in this place, lurking in filth-encrusted tiles and knobless, shattered doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
-Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across the room, leaving the facade of our galaxy and wandering into space unknown.
+Courage pushed us downward through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our only reward in a putrid ooze that had flooded the lower caverns, and waterlogged corpses that had bubbled to the surface.
 
-Courage pushed us downward through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had flooded the lower caverns, and waterlogged corpses that had bubbled to the surface.
+
+-- OBSOLETE
+
+
+No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I began to cry.
+
+There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
+
+A soft glow emanated from the somehow living flowers of the garden. Still, there was a primal fear screaming at me to stay away. My resolve gave way to my instincts, and I fled. I began to cough violently.
+
 
 two palaces --> revolution
 mausoleum/bathes --> plague
@@ -308,6 +328,7 @@ dig
 starting dig number = # of participating explorers
 novice -> roll 2 dice
 veteran -> if all diggers participating are veteran or higher, roll 3 dice.
+
 Exploration -> For each participating digger, draw one card from the artifact deck. Keep one and put the rest on the bottom. This is a zero-cost action. (discard disproven artifacts?)
 
 research
@@ -315,9 +336,11 @@ research artifacts or locations to get research pieces. can also trigger researc
 artifacts have a difficulty level for research. roll 1d6 + # of participating researchers to beat difficulty level.
 research has three tiers: corners (rank 1), sides (rank 2), center (rank 3).
 if you already have all the research of a tier, you instead get money equal to the tier.
+Having certain revelations discovered can give bonuses to research rolls.
+
 Independent research -> difficultly 4, 10, 16, one research of rank 1, 2, or 3 (respectively). This is a zero-cost action.
 Flip over any artifact that has been researched this round.
-Having certain revelations discovered can give bonuses to research rolls.
+
 
 exhibit (this is a zero-cost action)
 artifacts can be displayed at a 1:1 ratio with the number of participating custodians.
@@ -326,6 +349,8 @@ each artifact in a set gives whatever the set value is
 each participating custodian gives +1 money
 once an exhibit is finished, roll 2d6 (different depending on the museum?). If both are strictly less than the number of participating custodians, add one influence to the pool.
 Artifacts can only be displayed once a round. Flip over any used artifact.
+
+when doing a site exploration (ie, going into the engine), any number of employees of any type can be brought along.
 
 POSSIBLE MINI-PLOTS
 -----

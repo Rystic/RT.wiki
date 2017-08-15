@@ -65,6 +65,7 @@ Planetarium is neutral, but would lean prophet.
 Engine is overwhelmingly Aliens
 Aliens intervening is with the other two obelisks besides Black Obelisk, with specific royal tiles.
 
+Black Obelisk/Planetarium
 
 Otherworldly Being (NEW)
 ----
@@ -207,21 +208,33 @@ Temple
 
 Withered (king)
 Devoured (queen)
-Hidden (prophet)
-Leave (alien)
+Escalation (prophet)
+Fruition (alien)
 
 Plundered (plague)
 Extinction (revolution)
 Splintered (exodus)
 Abduction (intervention)
 
-alien/exodus/leave ->
+king/plague/withered
+king/plague/plundered
+king/revolution/withered
+king/revolution/extinction
+
+queen/exodus/devoured -> Members of the Harem begin eating stragglers trying to escape
+queen/exodus/splintered -> The queen's influence causes a band of escaping refugees to divide and break apart.
+queen/plague/devoured -> The queen and her followers eat the corpses in the Royal Mausoleum, and die from illness.
+queen/plague/plundered -> Drunkenness leads to the queen suffering a terrible fate that imprints on the Moss Obelisk.
+
+alien/exodus/fruition -> aliens successfully establish a colony on earth, and begin interacting with humans.
 alien/exodus/splintered -> aliens retreat from the surface and all their activity ceases.
-alien/intervention/leave ->
+alien/intervention/fruition -> humans visit the obelisks created by the aliens
 alien/intervention/abduction -> aliens take the sick people into the engine to attempt to cure them
 
 prophet/intervention/abduction -> prophet is taken into the engine, and cured of his disease
-prophet/intervention/hidden ->
+prophet/intervention/escalation -> prophet begins to worship the obelisk and kill aristocrats
+prophet/revolution/escalation -> prophet leads his followers to attack the Derelict Palace
+prophet/revolution/extinction -> the prophet and his followers are killed in the sprawling tomb
 
 
 Harem believed to be cursed.
@@ -295,18 +308,18 @@ dig
 starting dig number = # of participating explorers
 novice -> roll 2 dice
 veteran -> if all diggers participating are veteran or higher, roll 3 dice.
-Exploration -> For each participating digger, draw one card from the artifact deck. Keep one and put the rest on the bottom. This is a free action. (discard disproven artifacts?)
+Exploration -> For each participating digger, draw one card from the artifact deck. Keep one and put the rest on the bottom. This is a zero-cost action. (discard disproven artifacts?)
 
 research
 research artifacts or locations to get research pieces. can also trigger research events.
 artifacts have a difficulty level for research. roll 1d6 + # of participating researchers to beat difficulty level.
 research has three tiers: corners (rank 1), sides (rank 2), center (rank 3).
 if you already have all the research of a tier, you instead get money equal to the tier.
-Independent research -> difficultly 4, 10, 16, one research of rank 1, 2, or 3 (respectively). This is a free action.
+Independent research -> difficultly 4, 10, 16, one research of rank 1, 2, or 3 (respectively). This is a zero-cost action.
 Flip over any artifact that has been researched this round.
 Having certain revelations discovered can give bonuses to research rolls.
 
-exhibit (this is a free action)
+exhibit (this is a zero-cost action)
 artifacts can be displayed at a 1:1 ratio with the number of participating custodians.
 each artifact out of a set gives +1 money
 each artifact in a set gives whatever the set value is

@@ -68,6 +68,7 @@ Aliens intervening is with the other two obelisks besides Black Obelisk, with sp
 
 Otherworldly Being (NEW)
 ----
+Any Bizarre Majority where at least four Common locations exist.
 Bizarre Majority equal to 1, where the Luminous Garden exists, and the Bathes exist.
 Bizarre Majority equal to 1, where the Unearthly Statues exist, and the Derelict Palace exists.
 

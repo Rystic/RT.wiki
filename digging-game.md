@@ -29,9 +29,21 @@ Breached Tunnel
 Worn Statues
 Sculptor's Studio
 
-Current Events:
+CURRENT EVENTS:
+----
+Current events are a real-life day long condition. They establish starting researches, rank 3 custodian set bonuses, and other game-changing benefits.
+
+Current events might require a certain number of locks to be solved to gain all their abilities.
+
+possible current event abilities:
+switching one type of research for another
+swapping in disproven locations
+making a certain class of employee universally available, free of influence
+keeping extra artifacts, or starting the game with specific artifacts
+allowing one class to be treated as if another (ie, meddling reporters as custodians).
 
 Explorer's logs
+----
 
 *When* are they being written? Is it after the fact? Would someone mention they cried?
 
@@ -73,6 +85,7 @@ Decay had made its home in this place, noted as we passed over encrusted tiles a
 
 Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had flooded the lower caverns, and waterlogged corpses that had bubbled to the surface.
 
+It looked as though human, cloven in half, but standing.
 
 -- OBSOLETE
 
@@ -99,12 +112,12 @@ Black Obelisk/Planetarium
 
 Otherworldly Being (NEW)
 ----
-Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist.
-Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, but the Black Obelisk does not exist.
-Bizarre Majority equal to 2, where the Engine doesn't exist, the Automated Garden exists, and the Bathes exist. (conflict a4)
-Bizarre Majority equal to 2, where the Engine doesn't exist, the Unearthly Statues exist, and the Derelict Palace exists. (conflict a4)
+Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist, and at least 2 Common locations exist.
+Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, and at least 3 Common locations exist.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Automated Garden exists, and the Bathes exist, but the Planetarium doesn't exist.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Unearthly Statues exist, and the Derelict Palace exists, but the Black Obelisk doesn't exist.
 
-garden -> no bath
+garden -> no bath 
 statues -> no palace
 no gardens, but bath
 no statues, but palace
@@ -113,11 +126,11 @@ engine
 
 Prophet (NEW)
 ----
-Bizarre Majority equal to 2, where the Engine exists, the Black Obelisk exists, at least 1 Royal location exists, and of the Automated Garden and Unearthly Statues, not all exist.
-Bizarre Majority equal to 2, where the Engine exists, at least 1 Royal location exists, and of the Automated Garden and Unearthly Statues, none exist.
-Bizarre Majority equal to 2, where the Engine doesn't exist, 
-Bizarre Majority equal to 2, where the Engine doesn't exist, at least 1 Royal location exists, and of the Black Obelisk and the Planetarium, both exist.
-
+Bizarre Majority equal to 2, where the Engine exists, and at least 3 Royal locations exist.
+Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, not all exist, and at least 2 Royal locations exist.
+Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, none exist, and at least 1 Royal location exists.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Black Obelisk exists, of the Automated Garden and Bathes, not all exist, and at least 1 Royal location exists.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Planetarium exists, of the Unearthly Statues and Derelict Palace, not all exist, and at least 1 Royal location exists.
 
 King (CURRENT)
 ----
@@ -155,7 +168,7 @@ Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, an
 Absolute Bizarre Majority less than 3, where three Obelisks exist.
 
 
-FP - RM - En - C - C - C - C
+FP - RM - En - C - C - C - C - C
  
 h - dp - rm - fp - B - B - C - C
 
@@ -336,6 +349,7 @@ if an employee would be promoted from rank 3 to rank 2, the museum decides if th
 from the specialist employees set aside, the museum may pick one of the promoting employee's class.
 their employees of this class may now promote to that, as can employees of other players, so long as influence can be paid.
 no other specialization can be chosen, so if another class would promote from 3 to 2, it can't (unless using another museum's specialization)
+if a museum runs out of it's available specialization, it may choose another.
 
 A round continues until no player has unused employees, or each player passes.
 A player's turn consists of using one type of employee for one type of action (eg, X number of explorers dig)

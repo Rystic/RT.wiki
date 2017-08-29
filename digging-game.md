@@ -81,25 +81,23 @@ Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood 
 mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
 
 (The Planetarium)
-Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked 
+Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across 
 
-across the room, leaving the facade of our galaxy and wandering into space unknown.
+the room, leaving the facade of our galaxy and wandering into space unknown.
 
-No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We 
+No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed 
 
-combed the building and took everything we could find, and headed home to begin our work.
+the building and took everything we could find, and headed home to begin our work.
 
-Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the palace. Whoever dwelled within had created a 
+Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the palace. Whoever dwelled within had created a brutal 
 
-brutal defense. What were they so afraid of?
+defense. What were they so afraid of?
 
 Decay had made its home in this place, noted as we passed encrusted tiles and shattered doors. It was only after exploring that we found the grotesque, 
 
 golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
-Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that 
-
-had
+Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had
 flooded the lower caverns, and waterlogged corpses that had bubbled to the surface.
 
 It amused me to think of what this place must have looked like with running water, and all its clever little tricks coming to life. Someone had taken 
@@ -121,9 +119,9 @@ No beauty in the desert could match the perfection of the white Obelisk. I didn'
 
 began to cry.
 
-There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to 
+There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough 
 
-cough violently.
+violently.
 
 A soft glow emanated from the somehow living flowers of the garden. Still, there was a primal fear screaming at me to stay away. My resolve gave way to my 
 
@@ -145,10 +143,14 @@ Black Obelisk/Planetarium
 
 Otherworldly Being (NEW)
 ----
-Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist, and at least 2 Common locations exist.
-Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, and at least 3 Common 
 
-locations exist.
+
+Bizarre Majority equal to 1, where the Engine doesn't exist, 
+
+Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist, and at least 2 Common locations exist.
+Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, and at least 3 Common locations 
+
+exist.
 Bizarre Majority equal to 2, where the Engine doesn't exist, the Automated Garden exists, and the Bathes exist, but the Planetarium doesn't exist.
 Bizarre Majority equal to 2, where the Engine doesn't exist, the Unearthly Statues exist, and the Derelict Palace exists, but the Black Obelisk doesn't 
 
@@ -164,6 +166,9 @@ engine
 
 Prophet (NEW)
 ----
+
+
+
 Bizarre Majority equal to 2, where the Engine exists, and at least 3 Royal locations exist.
 Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, not all exist, and at least 2 Royal locations exist.
 Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, none exist, and at least 1 Royal location exists.
@@ -318,9 +323,9 @@ Splintered (exodus)
 Abduction (intervention)
 
 king/plague/withered -> Without water, the king's followers begin to die of dehydration.
-king/plague/plundered -> Centuries after the story, thieves plunder the Royal sites, stripping them of anything valuable, except "cursed" items they 
+king/plague/plundered -> Centuries after the story, thieves plunder the Royal sites, stripping them of anything valuable, except "cursed" items they believe 
 
-believe lead to death.
+lead to death.
 king/revolution/withered -> The king drains the oasis into the sprawling tomb, to stop insurgents from hiding bodies.
 king/revolution/extinction -> The king begins arresting and killing the prophet's followers, leading to a full on war.
 
@@ -409,11 +414,17 @@ too complicated/confusing
 problem: why would people ever multi-specialize?
 research events could give bonuses for multiple specialization types.
 
-each location/artifact has a # of dice you roll to research
+each location/artifact has a # of dice you roll to research (easy: 3, medium: 4, hard: 5)
 each specialized researcher reduces the dice rolled by 1
 take the lowest die
 so it's a waste to have every single researcher specialized in the same thing, unless you expect to exclusively be researching one catagory.
 
+
+Digging:
+----
+How do I make digging not boring?
+
+22,22,23,33,33,34,44,44
 
 GAMEPLAY
 -----
@@ -487,9 +498,9 @@ each participating custodian gives +1 money
 once an exhibit is finished, roll 2d6 (different depending on the museum?). If both are strictly less than the number of participating custodians, add one 
 
 influence to the pool.
-OR, each custodian has a value that you get if you succeed the museum roll (ie, influence, +1 money for each item in a set, etc). Choose one custodian of 
+OR, each custodian has a value that you get if you succeed the museum roll (ie, influence, +1 money for each item in a set, etc). Choose one custodian of the 
 
-the lowest participating rank and take the bonus. Set aside the chosen custodian (no longer participating), and repeat until a roll fails.
+lowest participating rank and take the bonus. Set aside the chosen custodian (no longer participating), and repeat until a roll fails.
 Artifacts can only be displayed once a round. Flip over any used artifact.
 
 curiators able to send artifacts to other museums?
@@ -562,17 +573,15 @@ Digging robots are used to drill a small network of tunnels to provide easy move
 
 The Black Obelisk is constructed by the aliens, to overcome the language barrier. It is actually a communication device that transfers meaning/intent 
 
-mentally, allowing communication without language. The aliens assume meaning/intent is enough because they underestimate how intelligent humans actually 
-
-are.
+mentally, allowing communication without language. The aliens assume meaning/intent is enough because they underestimate how intelligent humans actually are.
 
 At first, the Black Obelisk seems to work, and humans react to what the aliens are trying to communicate.
 
 ----
 
-The aliens feel the anger from the Black Obelisk feeding back into their minds. They are too afraid to shut it down, since they're not sure what it would 
+The aliens feel the anger from the Black Obelisk feeding back into their minds. They are too afraid to shut it down, since they're not sure what it would do 
 
-do to the humans.
+to the humans.
 
 For awhile, the aliens retreat back into the Engine.
 
@@ -594,9 +603,9 @@ The King begins curtailing the violence, throwing the more violent of the Prophe
 
 The aliens are horrified at the violence they've caused. They seek a means to undo it, but know very little about human psychology.
 
-The aliens see how humans congregate at the statues gardens in the (now) Derelict Palace. They assume statues provide some sense of comfort, and note how 
+The aliens see how humans congregate at the statues gardens in the (now) Derelict Palace. They assume statues provide some sense of comfort, and note how old 
 
-old statues are always being replaced with new ones.
+statues are always being replaced with new ones.
 
 A plan is devised to create a new Communication Obelisk, and use the feelings of comfort to override the malice within the Black Obelisk.
 
@@ -608,9 +617,7 @@ Reacting to the new problem of disease, the aliens take the Prophet into the Eng
 
 since they have very little knowledge of human biology.
 
-Despite their best attempts, the aliens find no actual disease or any significant differences between the Prophet and the healthy subject. Both are 
-
-released.
+Despite their best attempts, the aliens find no actual disease or any significant differences between the Prophet and the healthy subject. Both are released.
 
 The Prophet has such a strong conviction in the aliens that after they treat him, he is cured of the psychological plague.
 
@@ -624,9 +631,9 @@ The Prophet leads his band of healthy survivors into the Sprawling Tomb, to hide
 
 The aliens, believing that the sick can be cured like the Prophet was, bring unhealthy survivors into the Engine to cure them.
 
-The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several 
+The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several oasises 
 
-oasises into the tunnels, flooding them. 
+into the tunnels, flooding them. 
 
 The Prophet and his followers are killed in the flooding.
 
@@ -656,9 +663,9 @@ The members of the Harem discover the Royal Mausoleum is full of bodies. They de
 
 out entirely.
 
-The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep into the Sprawling Tomb to reclaim his corpses, and finds the aliens. He 
+The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep into the Sprawling Tomb to reclaim his corpses, and finds the aliens. He is 
 
-is added to the collection of the sick.
+added to the collection of the sick.
 
 The aliens, locked away in the Engine, are unable to find a cure (not knowing there's no actual disease to cure), and eventually die off.
 

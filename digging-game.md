@@ -98,7 +98,7 @@ Decay had made its home in this place, noted as we passed encrusted tiles and sh
 golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
 Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had
-flooded the lower caverns, and waterlogged corpses that had bubbled to the surface.
+flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
 
 It amused me to think of what this place must have looked like with running water, and all its clever little tricks coming to life. Someone had taken 
 
@@ -145,7 +145,8 @@ Otherworldly Being (NEW)
 ----
 
 
-Bizarre Majority equal to 1, where the Engine doesn't exist, 
+Bizarre Majority equal to 1, where the Engine doesn't exist, and of the Black Obelisk and Planetarium, none exist.
+Bizarre Majority equal to 1, where the Engine doesn't exist, and of the Derelict Palace and Fortified Palace, none exist.
 
 Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist, and at least 2 Common locations exist.
 Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, and at least 3 Common locations 
@@ -167,7 +168,7 @@ engine
 Prophet (NEW)
 ----
 
-
+Bizarre Majority equal to 1, where the Engine doesn't exist, where of the Black Obelisk and Planetarium, at least one exists, and at least one Palace exists.
 
 Bizarre Majority equal to 2, where the Engine exists, and at least 3 Royal locations exist.
 Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, not all exist, and at least 2 Royal locations exist.

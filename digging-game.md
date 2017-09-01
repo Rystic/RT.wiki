@@ -11,7 +11,7 @@ Unearthly Statues (Pearlescent Obelisk)
 Automated Garden (Moss Obelisk) (Automated Garden?)
 
 Abandon Homes
-Emptied Oasis
+Emptied Oasises
 Profaned Temple
 Sprawling Tomb
 Ancient Library
@@ -31,7 +31,9 @@ Sculptor's Studio
 
 CURRENT EVENTS:
 ----
-Current events are a real-life day long condition. They establish starting researches, rank 3 custodian set bonuses, and other game-changing benefits.
+Current events are a real-life day long condition. They establish starting researches, rank 3 custodian set bonuses, and other game-changing 
+
+benefits.
 
 Current events might require a certain number of locks to be solved to gain all their abilities.
 
@@ -58,6 +60,20 @@ Be able to track money, influence, and employees
 Create a few basic research topics.
 Create a few basic artifacts.
 
+GOALS AND DEADLINES
+----
+SEPTEMBER
+-> Finish the parity rules for all the characters.
+-> Finalize all the rules for the characters, making tweaks where necessary.
+-> Begin developing the rules for the events.
+-> Create the first 20 minor locations, and physically create them for game play.
+
+OCTOBER
+----
+-> Finish the rules for all events/endings.
+-> Finish the first draft of all the minor locations.
+-> Begin play-testing.
+
 
 EXPLORER'S LOGS
 ----
@@ -66,66 +82,86 @@ EXPLORER'S LOGS
 Among the bones and waste, the Obelisk stood silent. Glaring at it filled me with a deep anger, although I couldn't understand why.
 
 (Automated Garden)
-There was a primal fear screaming at me to stay away from the garden. The rusted grinding of still-living machinery could be heard far away, and the 
+There was a primal fear screaming at me to stay away from the garden. The rusted grinding of still-living machinery could be heard far away, 
 
-increasing loudness did nothing for my unease. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
+and the increasing loudness did nothing for my unease. My resolve gave way to my instincts, and I fled before I reached it. I began to cough 
+
+violently.
 
 (Unearthly Statues)
-What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to be found in 
+What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to 
 
-things so... inhuman. After time, my disgust became jealousy for such horrifying talent.
+be found in things so... inhuman. After time, my disgust became jealousy for such horrifying talent.
 
 (The Engine)
-Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of 
+Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to 
 
-mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
+some sort of mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
 
 (The Planetarium)
-Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I walked across 
+Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapped far beyond our own solar system. My mind lagged behind as I 
 
-the room, leaving the facade of our galaxy and wandering into space unknown.
+walked across the room, leaving the facade of our galaxy and wandering into space unknown.
 
-No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed 
+(Fortified Palace)
+Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the palace. Whoever dwelled within had 
 
-the building and took everything we could find, and headed home to begin our work.
+created a brutal defense. What were they so afraid of?
 
-Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the palace. Whoever dwelled within had created a brutal 
+(Derelict Palace)
+Decay had made its home in this place, noted as we passed encrusted tiles and shattered doors. It was only after exploring that we found the 
 
-defense. What were they so afraid of?
+grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
-Decay had made its home in this place, noted as we passed encrusted tiles and shattered doors. It was only after exploring that we found the grotesque, 
+(The Bathes)
+It amused me to think of what this place had been with running water, and all its clever little tricks coming to life. Someone had taken 
 
-golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+engineering and made it art, and each room felt like a riddle, trying to picture all the contraptions firing at once. Still, with such 
 
-Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had
-flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
+opulence, I had my doubts that bathing was the only thing taking place here.
 
-It amused me to think of what this place must have looked like with running water, and all its clever little tricks coming to life. Someone had taken 
+(The Sprawling Tomb)
+Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid 
 
-engineering and made it art, and each room felt like a riddle, trying to picture all the contraptions firing at once. Still, with such opulence, I had my 
+ooze that had flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
 
-doubts that bathing was the only thing taking place here.
+(The Library)
+No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient 
+
+texts. We combed the building and took everything we could find, and headed home to begin our work.
+
+One by one, 
+
+Nothing of the temple's outer disrepair prepared me for what I saw when I opened those doors. Cages, placed over spent firewood. Seats, now mounted with vicious nails forking in all directions. Any pretense of godliness here had long since been extinguished.
+
+
+This was a place of torture.
+seats with pertruding nails, 
+
+stone stained by dry blood, the chains and rusted metal nailed to the seats. Bones.
+
+when I opened those doors.
 
 But again, we noticed the haunting red symbols, though fewer.
 
 Inside felt even more haunted; .
 
-It looked as though human, cloven in half, but standing.
+It looked as though human, cloven in half, yet standing.
 
 -- OBSOLETE
 
 
-No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes welled up, and I 
+No beauty in the desert could match the perfection of the white Obelisk. I didn't care what it was worth. I wanted it for myself. My eyes 
 
-began to cry.
+welled up, and I began to cry.
 
-There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I began to cough 
+There was a primal fear screaming at me to stay away from the Obelisk. My resolve gave way to my instincts, and I fled before I reached it. I 
 
-violently.
+began to cough violently.
 
-A soft glow emanated from the somehow living flowers of the garden. Still, there was a primal fear screaming at me to stay away. My resolve gave way to my 
+A soft glow emanated from the somehow living flowers of the garden. Still, there was a primal fear screaming at me to stay away. My resolve 
 
-instincts, and I fled. I began to cough violently.
+gave way to my instincts, and I fled. I began to cough violently.
 
 
 two palaces --> revolution
@@ -148,14 +184,18 @@ Otherworldly Being (NEW)
 Bizarre Majority equal to 1, where the Engine doesn't exist, and of the Black Obelisk and Planetarium, none exist.
 Bizarre Majority equal to 1, where the Engine doesn't exist, and of the Derelict Palace and Fortified Palace, none exist.
 
-Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist, and at least 2 Common locations exist.
-Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, and at least 3 Common locations 
+Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, both exist, and at least 2 Common 
+
+locations exist.
+Bizarre Majority equal to 2, where the Engine exists, and of the Automated Garden and Unearthly Statues, at least one exists, and at least 3 
+
+Common locations exist.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Automated Garden exists, and the Bathes exist, but the Planetarium doesn't 
 
 exist.
-Bizarre Majority equal to 2, where the Engine doesn't exist, the Automated Garden exists, and the Bathes exist, but the Planetarium doesn't exist.
-Bizarre Majority equal to 2, where the Engine doesn't exist, the Unearthly Statues exist, and the Derelict Palace exists, but the Black Obelisk doesn't 
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Unearthly Statues exist, and the Derelict Palace exists, but the Black 
 
-exist.
+Obelisk doesn't exist.
 Bizarre Majority equal to or greater than 3.
 
 garden -> no bath 
@@ -168,27 +208,33 @@ engine
 Prophet (NEW)
 ----
 
-Bizarre Majority equal to 1, where the Engine doesn't exist, where of the Black Obelisk and Planetarium, at least one exists, and at least one Palace exists.
+Bizarre Majority equal to 1, where the Engine doesn't exist, where of the Black Obelisk and Planetarium, at least one exists, and at least one 
+
+Palace exists.
 
 Bizarre Majority equal to 2, where the Engine exists, and at least 3 Royal locations exist.
-Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, not all exist, and at least 2 Royal locations exist.
-Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, none exist, and at least 1 Royal location exists.
-Bizarre Majority equal to 2, where the Engine doesn't exist, the Black Obelisk exists, of the Automated Garden and Bathes, not all exist, and at least 1 
+Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, not all exist, and at least 2 Royal 
 
-Royal location exists.
-Bizarre Majority equal to 2, where the Engine doesn't exist, the Planetarium exists, of the Unearthly Statues and Derelict Palace, not all exist, and at 
+locations exist.
+Bizarre Majority equal to 2, where the Engine exists, of the Automated Garden and Unearthly Statues, none exist, and at least 1 Royal location 
 
-least 1 Royal location exists.
+exists.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Black Obelisk exists, of the Automated Garden and Bathes, not all exist, and 
+
+at least 1 Royal location exists.
+Bizarre Majority equal to 2, where the Engine doesn't exist, the Planetarium exists, of the Unearthly Statues and Derelict Palace, not all 
+
+exist, and at least 1 Royal location exists.
 
 King (CURRENT)
 ----
 Absolute Royal Majority equal to 1, where both Palaces exist.
-Absolute Royal Majority equal to 1, where only one Palace exists, and the Royal Mausoleum exists, and of the Luminous Garden, Unearthly Statues, and Black 
+Absolute Royal Majority equal to 1, where only one Palace exists, and the Royal Mausoleum exists, and of the Luminous Garden, Unearthly 
 
-Obelisk, none exist.
-Absolute Royal Majority equal to 1, where only one Palace exists, either the Black Obelisk exists or Unearthly Statues exist, but the Luminous Garden does 
+Statues, and Black Obelisk, none exist.
+Absolute Royal Majority equal to 1, where only one Palace exists, either the Black Obelisk exists or Unearthly Statues exist, but the Luminous 
 
-not exist.
+Garden does not exist.
 Absolute Royal Majority equal to 2, where Derelict Palace exists, but the Bathes don't exist.
 Absolute Royal Majority equal to 2, where the Fortified Palace and Royal Mausoleum exist, but the Harem doesn't exist.
 Absolute Royal Majority equal to 2, where the Fortified Palace, Derelict Palace, and Royal Mausoleum all exist.
@@ -198,12 +244,14 @@ Absolute Royal Majority equal to 3, where both Palaces exist and the Luminous Ga
 Queen (CURRENT)
 ----
 Any Royal Majority where no Palaces exist.
-Absolute Royal Majority equal to 1, where only one Palace exists, and of the Luminous Garden, Unearthly Statues, Black Obelisk, and Royal Mausoleum, none 
+Absolute Royal Majority equal to 1, where only one Palace exists, and of the Luminous Garden, Unearthly Statues, Black Obelisk, and Royal 
 
-exist.
+Mausoleum, none exist.
 Absolute Royal Majority equal to 1, where only one Palace exists, and the Luminous Garden exists.
 Absolute Royal Majority equal to 2, where the Harem exists, but the Derelict Palace does not exist.
-Absolute Royal Majority equal to 2, where Derelict Palace and Bathes both exist, but the Fortified Palace and Royal Mausoleum don't both exist.
+Absolute Royal Majority equal to 2, where Derelict Palace and Bathes both exist, but the Fortified Palace and Royal Mausoleum don't both 
+
+exist.
 Absolute Royal Majority equal to 3, where only one Palace exists.
 Absolute Royal Majority equal to 3, where the Luminous Garden exists.
 Absolute Royal Majority equal to or greater than 4.
@@ -218,7 +266,9 @@ Absolute Bizarre Majority equal to or greater than 3.
 Prophet
 ----
 Absolute Bizarre Majority equal to 1, where at least two Royal tiles exist, and exactly two Obelisks exist.
-Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, and at least one Obelisk exists, but the Moss Obelisk does not exist.
+Absolute Bizarre Majority equal to 1, where the Engine and Planetarium exist, and at least one Obelisk exists, but the Moss Obelisk does not 
+
+exist.
 Absolute Bizarre Majority less than 3, where three Obelisks exist.
 
 
@@ -243,7 +293,9 @@ Queen
 ----
 Absolute Royal Majority equal to 1 where the Harem exists, and no Obelisks exist.
 Absolute Royal Majority equal to 1 the Bathes exist, and at most one Palace exists.
-Any Royal Majority where the Bathes or Harem exist, and the Royal Mausoleum exists, and the Moss-covered Obelisk is the only Obelisk that exists.
+Any Royal Majority where the Bathes or Harem exist, and the Royal Mausoleum exists, and the Moss-covered Obelisk is the only Obelisk that 
+
+exists.
 Absolute Royal Majority equal to or greater than 2, where the Bathes and Harem both exist, and at most one Obelisk exists.
 
 
@@ -276,7 +328,9 @@ Parity with four common tiles, where both the Derelict Palace and Fortified Pala
 Queen
 ----
 Any Royal Majority where the Harem exists, but no Palace exists.
-Any Royal Majority where the Bathes or Harem exist, and the Royal Mausoleum exists, and the Moss-covered Obelisk is the only Obelisk that exists.
+Any Royal Majority where the Bathes or Harem exist, and the Royal Mausoleum exists, and the Moss-covered Obelisk is the only Obelisk that 
+
+exists.
 Absolute Royal Majority equal to or greater than 2, where the Bathes and Harem both exist, and at most one Obelisk exists.
 
 Parity with no common tiles, where the Bathes and Harem exist.
@@ -324,9 +378,9 @@ Splintered (exodus)
 Abduction (intervention)
 
 king/plague/withered -> Without water, the king's followers begin to die of dehydration.
-king/plague/plundered -> Centuries after the story, thieves plunder the Royal sites, stripping them of anything valuable, except "cursed" items they believe 
+king/plague/plundered -> Centuries after the story, thieves plunder the Royal sites, stripping them of anything valuable, except "cursed" 
 
-lead to death.
+items they believe lead to death.
 king/revolution/withered -> The king drains the oasis into the sprawling tomb, to stop insurgents from hiding bodies.
 king/revolution/extinction -> The king begins arresting and killing the prophet's followers, leading to a full on war.
 
@@ -389,9 +443,9 @@ Solving ciphers.
 Should custodians be able to take artifacts from other players?
 Probably not.
 
-Researchers should put research tokens on artifacts they research. Whenever an artifact with a research token is used in an exhibit, a token gets removed 
+Researchers should put research tokens on artifacts they research. Whenever an artifact with a research token is used in an exhibit, a token 
 
-instead of the artifact be exhausted. An artifact with a research token cannot be researched until none are left.
+gets removed instead of the artifact be exhausted. An artifact with a research token cannot be researched until none are left.
 
 Right now, research is just rolling one die. It should be expanded.
 Could research use the various colored dice?
@@ -425,7 +479,39 @@ Digging:
 ----
 How do I make digging not boring?
 
-22,22,23,33,33,34,44,44
+Moreover, how do I make it *balanced*?
+
+What does it mean for digging to be *balanced*?
+
+1) Small investment to get early results (major tiles 1-4), but more focus to get latter results (major tiles 5-8)
+2) Digging should be straight forward (tons of little tokens == bad)
+3) "Buried" tokens on all eight major locations (1,1,2,2,3,3,4,4)
+4) To remove a Buried token, your dig score must be at least as high as the number of buried tokens on the tile.
+5) This requires a total of 20 successful digs (roughly the same number of rounds in a game).
+
+"Buried" tokens are two sided?
+
+Maybe the bonuses apply to the dug location?
+
+Bonuses should be immediate, otherwise it gets confusing. Or, they should be added to the pool.
+But if that's the case, how can bonuses stack? That is, why is conquering a location with 4 bonuses better than four locations with 1?
+
+There are five abilities with four copies each. Each ability has three tiers.
+
+Swap - swap X uncovered Buried tokens between locations. Max: you may swap this location with a disproved one.
+Cache - look at the top X cards of the artifact deck, and keep any that match the location's type.
+Experience - promote X employees, ignoring any costs.
+
+In each case, four of a kind triggers an event? Or maybe a research project?
+
+Might have to think about these abilities.
+
+Locations can be "scored" (flipped over and abilities executed) at ANY TIME after they've been completely dug. When the game ends, all tiles 
+
+that have been completely dug flip over.
+
+
+Dig roll aside, what are the benefits to bringing multiple diggers? That might be enough.
 
 GAMEPLAY
 -----
@@ -459,9 +545,9 @@ Promoting after a free action is optional? Shouldn't be.
 
 After a successful action, one participating employee promotes. The chosen employee must be of the lowest rank participating.
 
-Whoever has the most influence in the pool gets to decide how money is spent (ie, becomes first player). Otherwise, if there is a tie, rotate control 
+Whoever has the most influence in the pool gets to decide how money is spent (ie, becomes first player). Otherwise, if there is a tie, rotate 
 
-clockwise until it reaches someone tied for most influence.
+control clockwise until it reaches someone tied for most influence.
 At the end of a round, 2 generic tiles are added to the board (max 20 rounds).
 
 money
@@ -476,9 +562,9 @@ starting dig number = # of participating explorers
 novice -> roll 2 dice
 veteran -> if all diggers participating are veteran or higher, roll 3 dice.
 
-Exploration -> For each participating digger, draw one card from the artifact deck. Keep one and put the rest on the bottom. This is a zero-cost action. 
+Exploration -> For each participating digger, draw one card from the artifact deck. Keep one and put the rest on the bottom. This is a zero-
 
-(discard disproven artifacts?)
+cost action. (discard disproven artifacts?)
 
 research
 research artifacts or locations to get research pieces. can also trigger research events.
@@ -496,12 +582,14 @@ artifacts can be displayed at a 1:1 ratio with the number of participating custo
 each artifact out of a set gives +1 money
 each artifact in a set gives whatever the set value is
 each participating custodian gives +1 money
-once an exhibit is finished, roll 2d6 (different depending on the museum?). If both are strictly less than the number of participating custodians, add one 
+once an exhibit is finished, roll 2d6 (different depending on the museum?). If both are strictly less than the number of participating 
 
-influence to the pool.
-OR, each custodian has a value that you get if you succeed the museum roll (ie, influence, +1 money for each item in a set, etc). Choose one custodian of the 
+custodians, add one influence to the pool.
+OR, each custodian has a value that you get if you succeed the museum roll (ie, influence, +1 money for each item in a set, etc). Choose one 
 
-lowest participating rank and take the bonus. Set aside the chosen custodian (no longer participating), and repeat until a roll fails.
+custodian of the lowest participating rank and take the bonus. Set aside the chosen custodian (no longer participating), and repeat until a 
+
+roll fails.
 Artifacts can only be displayed once a round. Flip over any used artifact.
 
 curiators able to send artifacts to other museums?
@@ -566,23 +654,29 @@ Deep in space, aliens observe life on Earth. For them, it is the first sign of l
 
 ----
 
-The aliens land on Earth, away from human civilization. They burrow into the ground to avoid unwanted attention, and create the Engine as a base on-planet.
+The aliens land on Earth, away from human civilization. They burrow into the ground to avoid unwanted attention, and create the Engine as a 
 
-Digging robots are used to drill a small network of tunnels to provide easy movement to human civilization with minimal time spent on the surface.
+base on-planet.
+
+Digging robots are used to drill a small network of tunnels to provide easy movement to human civilization with minimal time spent on the 
+
+surface.
 
 ----
 
-The Black Obelisk is constructed by the aliens, to overcome the language barrier. It is actually a communication device that transfers meaning/intent 
+The Black Obelisk is constructed by the aliens, to overcome the language barrier. It is actually a communication device that transfers 
 
-mentally, allowing communication without language. The aliens assume meaning/intent is enough because they underestimate how intelligent humans actually are.
+meaning/intent mentally, allowing communication without language. The aliens assume meaning/intent is enough because they underestimate how 
+
+intelligent humans actually are.
 
 At first, the Black Obelisk seems to work, and humans react to what the aliens are trying to communicate.
 
 ----
 
-The aliens feel the anger from the Black Obelisk feeding back into their minds. They are too afraid to shut it down, since they're not sure what it would do 
+The aliens feel the anger from the Black Obelisk feeding back into their minds. They are too afraid to shut it down, since they're not sure 
 
-to the humans.
+what it would do to the humans.
 
 For awhile, the aliens retreat back into the Engine.
 
@@ -598,33 +692,61 @@ Brainwashed aristocrats throw their wealth behind the inquisition.
 
 Alien worshippers began congregating at the Planetarium as their new temple.
 
-The King begins curtailing the violence, throwing the more violent of the Prophet's congregation into a large prison (which would later become the Harem).
+The King begins curtailing the violence, throwing the more violent of the Prophet's congregation into a large prison (which would later become 
 
---- meanwhile
+the Harem).
 
 The aliens are horrified at the violence they've caused. They seek a means to undo it, but know very little about human psychology.
 
-The aliens see how humans congregate at the statues gardens in the (now) Derelict Palace. They assume statues provide some sense of comfort, and note how old 
+The aliens see how humans congregate at the statues gardens in the Derelict Palace. They assume statues provide some sense of comfort, and 
 
-statues are always being replaced with new ones.
+note how old statues are always being replaced with new ones.
 
 A plan is devised to create a new Communication Obelisk, and use the feelings of comfort to override the malice within the Black Obelisk.
 
-The Uneartly Statues are created by the aliens, with the Pearlescent Obelisk at the center.
+The Uneartly Statues are created by the aliens, with the Pearlescent Obelisk at the center. These statues were made to resemble the aliens.
+
+The King and his followers are drawn to the new statues, but feel disgust at them.
+
+The Unearthly Statues become the talk of the town, because of both their mysteriousness and their masterful design.
+
+Not wanting his own collection to be overshadowed, the King begins feeling great jealousy, which is amplified by the Pearlescent Obelisk.
+
+Without an artist as talented as the aliens, the King decides to use prisoners from the Prophet's congregation to make his own set of 
+
+grotesque statues.
+
+Cutting prisoners open from the neck to the plevis, sewing them such that it would seem they were ripping themselves open, and finally gilding 
+
+the mutilated corpse in gold, the King began his own collection of horrifying statues.
+
+This method was chosen to emulate what the Unearthly Statues looked like; the aliens resemble humans though cloven in half, and the king made 
+
+statues of people cut down the center.
+
+The aliens make one last attempt to calm the humans, this time trying to emulate the Bathes (which, at the time, had an exterior covered in 
+
+overgrown plants).
+
+Not fully grasping the concept of human bathing (or ever seeing inside the Bathes), the aliens assume the building is meant for vegetation.
+
+The Automated Garden is created, with the Moss Obelisk at the center. Machinery is set up so the garden will be able to maintain itself.
 
 ---
 
-Reacting to the new problem of disease, the aliens take the Prophet into the Engine, in an attempt to cure him. They use another healthy human to compare, 
+Reacting to the new problem of disease, the aliens take the Prophet into the Engine, in an attempt to cure him. They use another healthy human 
 
-since they have very little knowledge of human biology.
+to compare, since they have very little knowledge of human biology.
 
-Despite their best attempts, the aliens find no actual disease or any significant differences between the Prophet and the healthy subject. Both are released.
+Despite their best attempts, the aliens find no actual disease or any significant differences between the Prophet and the healthy subject. 
+
+Both are released.
 
 The Prophet has such a strong conviction in the aliens that after they treat him, he is cured of the psychological plague.
 
 The Exodus begins; survivors begin organizing and gathering supplies to abandon the region.
 
-Aliens create tunnels from the Engine to avoid the carnage on the surface.
+Aliens create even more tunnels from the Engine to avoid the carnage on the surface.
 
 The humans misunderstand the purpose of the tunnels, and begin using them as a tomb.
 
@@ -632,9 +754,9 @@ The Prophet leads his band of healthy survivors into the Sprawling Tomb, to hide
 
 The aliens, believing that the sick can be cured like the Prophet was, bring unhealthy survivors into the Engine to cure them.
 
-The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain several oasises 
+The King's followers begin to fear the Sprawling Tomb, thinking it will take away their source of bodies to gild. In retaliation, they drain 
 
-into the tunnels, flooding them. 
+several oasises into the tunnels, flooding them. 
 
 The Prophet and his followers are killed in the flooding.
 
@@ -646,30 +768,34 @@ The Harem begins hunting survivors for sustenance.
 
 It's discovered the Prophet has died.
 
-The Exodus breaks apart, and splits into tribes. Some want to defend themselves from the Harem, the others want to recover the stolen bodies in the 
+The Exodus breaks apart, and splits into tribes. Some want to defend themselves from the Harem, the others want to recover the stolen bodies 
 
-Mausoleum.
+in the Mausoleum.
 
-Without food or water, the King's followers and those that oppose them engage in a battle of attrition with no survivors.
+Running low on food and water, the King's followers and those that oppose them engage in a battle of attrition with no survivors.
 
 Wandering tribes begin putting up warning signs when they encounter Harem activity.
 
-All agriculture in the region ceases, and for intents and purposes, it becomes unlivable. This ends the production of the numbness drug.
+All agriculture in the region ceases, and for intents and purposes, it becomes unlivable.
+
+The Bathes dry up after being raided multiple times for water. All vegetation within dries up and dies. This ends the production of the 
+
+numbness drug.
 
 Quickly running out of a means to paralyze their victims, the Harem starts using blunt weapons to knock people unconscious.
 
 The remaining tribes in the region are picked off one-by-one by the Harem.
 
-The members of the Harem discover the Royal Mausoleum is full of bodies. They devour these, but the rot causes another outbreak of the plague, wiping them 
+The members of the Harem discover the Royal Mausoleum is full of bodies. They devour these, but the rot causes another outbreak of the plague, 
 
-out entirely.
+wiping them out entirely.
 
-The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep into the Sprawling Tomb to reclaim his corpses, and finds the aliens. He is 
+The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep into the Sprawling Tomb to reclaim his corpses, and finds the 
 
-added to the collection of the sick.
+aliens. He is added to the collection of the sick.
 
 The aliens, locked away in the Engine, are unable to find a cure (not knowing there's no actual disease to cure), and eventually die off.
 
-Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although still inflicted 
+Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although 
 
-from the Pain, his treatment surgically adjusts his brain, allowing him to communicate mentally.
+still inflicted from the Pain, his treatment surgically adjusts his brain, allowing him to communicate mentally.

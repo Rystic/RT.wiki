@@ -63,7 +63,7 @@ GOALS AND DEADLINES
 SEPTEMBER
 -> Finish the parity rules for all the characters.
 -> Finalize all the rules for the characters, making tweaks where necessary.
--> Begin developing the rules for the events.
+-> Begin developing the rules for the Events.
 -> Create the first 20 minor locations, and physically create them for game play.
 
 OCTOBER
@@ -100,13 +100,15 @@ Decay had made its home in this place, noted as we passed encrusted tiles and sh
 (The Bathes)
 It amused me to think of what this place had been with running water, and all its clever little tricks coming to life. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture all the contraptions firing at once. Still, with such opulence, I had my doubts that bathing was the only thing taking place here.
 
+It amused me to think of what this place had been with running water. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture all its clever little tricks coming to life. Still, with such opulence, I had my doubts that bathing was the only thing taking place here.
+
 (The Sprawling Tomb)
 Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
 
 (The Library)
 No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed the building and took everything we could find, and headed home to begin our work.
 
-One by one, 
+Slowly, I began to notice it. Cages over spent firewood. Wandering through the temple, I saw it. Forked nails mounted into seats. Finally, I understood it. All the evil of the human soul was here.
 
 Nothing of the temple's outer disrepair prepared me for what I saw when I opened those doors. 
 
@@ -469,7 +471,7 @@ So what is the benefit of multiple diggers?
 After a dig succeeds, move your marker right a number of times equal to the # of participating diggers.
 For every point of spill-over (ie, moves remaining while on rightmost tile), draw that many cards from the artifact deck, keeping one and putting the rest on the bottom.
 
-Novice diggers may only remove buried tokens from the leftmost tile.
+Novice diggers may only remove buried tokens from the leftmost tile, even if their marker is furthur along the line.
 
 ENDINGS
 ----
@@ -485,7 +487,7 @@ Highest tier ending may be blocked by a lock, forcing 2nd highest ending.
 GAMEPLAY
 -----
 rank goes high to low (ie, rank 4 worst, rank 1 best)
-
+(I don't like this. It feels unintuitive)
 
 before game:
 each player picks a museum, and sets aside all employees related to their "alignment" (bizarre, royal, common).
@@ -613,13 +615,25 @@ STORY BREAKDOWN:
 
 Deep in space, aliens observe life on Earth. For them, it is the first sign of life ever discovered off-planet.
 
+The new species they've discovered intrigues them, due to the similarities in both size and shape (both species have two legs, two arms). The major differences are the torso, which folds inward and has pertruding bones for the aliens, and the aliens' lack of heads, instead having their torsos rise up into a long nub, with tough outer-bone holding it steady.
+
 ----
 
 The aliens land on Earth, away from human civilization. They burrow into the ground to avoid unwanted attention, and create the Engine as a base on-planet.
 
 Digging robots are used to drill a small network of tunnels to provide easy movement to human civilization with minimal time spent on the surface.
 
-----
+After establishing themselves, the aliens start observing humanity closer and begin to realize humans are a species capable of intelligence and critical thinking.
+
+The aliens' goal becomes to communicate with humanity, hoping to unite the two species.
+
+Covering themselves in human cloth (emulating clothes, to appear more "human"), the aliens roam peacefully among smaller human villages.
+
+Despite being covered completely in cloth, the aliens' bodies are still at least partially visible, and humans that see them realize they are not human.
+
+One such human becomes publicly vocal about it, gathering humans to follow the aliens around, believing them to be divine.
+
+Unbeknownst to the aliens, a small cult of worshippers begins to form around them.
 
 The Black Obelisk is constructed by the aliens, to overcome the language barrier. It is actually a communication device that transfers meaning/intent mentally, allowing communication without language. The aliens assume meaning/intent is enough because they underestimate how intelligent humans actually are.
 
@@ -655,7 +669,7 @@ The Uneartly Statues are created by the aliens, with the Pearlescent Obelisk at 
 
 The King and his followers are drawn to the new statues, but feel disgust at them.
 
-The Unearthly Statues become the talk of the town, because of both their mysteriousness and their masterful design.
+The Unearthly Statues become the talk of the town, because of both their horrific mysteriousness and their masterful design.
 
 Not wanting his own collection to be overshadowed, the King begins feeling great jealousy, which is amplified by the Pearlescent Obelisk.
 
@@ -722,3 +736,7 @@ The King, thinking the missing bodies in the Mausoleum were stolen, wanders deep
 The aliens, locked away in the Engine, are unable to find a cure (not knowing there's no actual disease to cure), and eventually die off.
 
 Centuries later, the King emerges from his pod (his pod was the only one damaged since he was the only one put in post-flooding). Although still inflicted from the Pain, his treatment surgically adjusts his brain, allowing him to communicate mentally.
+
+With knowledge of ancient treasure caches, and the ability to communicate with literally every living creature, the re-emerged King wanders from the desert and becomes famous for his "discoveries". His mental communication puts memories of him speaking in the brains of those around him, so the fact he never verbally talks goes unnoticed.
+
+After two decades l

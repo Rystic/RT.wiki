@@ -100,7 +100,7 @@ Decay had made its home in this place, noted as we passed encrusted tiles and sh
 (The Bathes)
 It amused me to think of what this place had been with running water, and all its clever little tricks coming to life. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture all the contraptions firing at once. Still, with such opulence, I had my doubts that bathing was the only thing taking place here.
 
-It amused me to think of what this place had been with running water. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture all its clever little tricks coming to life. Still, with such opulence, I had my doubts that bathing was the only thing taking place here.
+It amused me to think of what this place had looked like with running water. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture each of the clever little tricks coming to life. Still, such opulence suggested much more than bathing had been taking place here.
 
 (The Sprawling Tomb)
 Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
@@ -108,7 +108,12 @@ Courage pushed us through those fetid tunnels; the smell alone let us know we we
 (The Library)
 No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed the building and took everything we could find, and headed home to begin our work.
 
-Slowly, I began to notice it. Cages over spent firewood. Wandering through the temple, I saw it. Forked nails mounted into seats. Finally, I understood it. All the evil of the human soul was here.
+The smell of rot was so ingrained that it clung centuries after the people here vanished. Seats once meant for the devout found themselves infested with cruel, pertruding nails. Shackles, cages, and burnt remains resting on spent firewood.
+
+Any pretense of godliness here had long since been extinguished. 
+
+Cages resting over spent firewood. Nails, cruel and forked, mounted into seats. 
+
 
 Nothing of the temple's outer disrepair prepared me for what I saw when I opened those doors. 
 
@@ -116,7 +121,7 @@ Nothing of the disrepair on the outside of the temple prepared me for what we fo
 
 forked nails and cages over spent firewood
 
-Cages, placed over spent firewood. Seats, now mounted with vicious nails forking in all directions. Any pretense of godliness here had long since been extinguished.
+Cages, placed over spent firewood. Seats, now mounted with vicious nails forking in all directions. 
 
 
 This was a place of torture.
@@ -154,6 +159,18 @@ Engine is overwhelmingly Aliens
 Aliens intervening is with the other two obelisks besides Black Obelisk, with specific royal tiles.
 
 Black Obelisk/Planetarium
+
+Otherworldly Being (simpler)
+----
+No Royal locations exist.
+Of the Black Obelisk and Planetarium, none exist.
+
+Prophet (simpler)
+----
+Of the Black Obelisk and Planetarium, both exist, and of the Derelict Palace and Fortified Palace, at least one exists.
+Of the Black Obelisk, the Profaned Temple, and the Derelict Palace, all exist.
+Of the Planetarium, the Profaned Temple, and the Fortified Palace, all exist.
+Of the Engine and Bathes, both exist, but the Automated Garden does not exist.
 
 Otherworldly Being (NEW)
 ----

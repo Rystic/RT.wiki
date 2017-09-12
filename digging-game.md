@@ -1,21 +1,21 @@
-Derelict Palace
-Fortified Palace
-Overgrown Bathes
-Royal Mausoleum
-Harem
+Derelict Palace (king/prophet/alien)
+Fortified Palace (king)
+Overgrown Bathes (queen/prophet/alien)
+Royal Mausoleum (queen/king)
+Harem (queen/king)
 
-The Engine
-Planetarium
-Black Obelisk
-Unearthly Statues (Pearlescent Obelisk)
-Automated Garden (Moss Obelisk) (Automated Garden?)
+The Engine (alien)
+Planetarium (prophet)
+Black Obelisk (prophet)
+Unearthly Statues (alien/king)
+Automated Garden (alien/queen)
 
-Abandon Homes
-Emptied Oasises
-Profaned Temple
-Sprawling Tomb
-Ancient Library
-Apothecary
+Abandon Homes (queen/alien)
+Emptied Oasises (king)
+Profaned Temple (prophet)
+Sprawling Tomb (king/prophet)
+Odd Library (alien)
+Apothecary (queen)
 
 Generic Tile:
 
@@ -83,7 +83,7 @@ Among the bones and waste, the Obelisk stood silent. Glaring at it filled me wit
 There was a primal fear screaming at me to stay away from the garden. The rusted grinding of still-living machinery could be heard far away, and the increasing loudness did nothing for my unease. My resolve gave way to my instincts, and I fled before I reached it. I began to cough violently.
 
 (Unearthly Statues)
-What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to be found in things so... inhuman. After time, my disgust became jealousy for such horrifying talent.
+What sort of degenerate had worked on that marble mound, where those horrible statues found home? There was a frightening amount of detail to be found in things so... inhuman. After time, my disgust became jealousy for such appalling talent.
 
 (The Engine)
 Bewilderment. Horror. Excitement. Every emotion surged at full force as I stood before a cave that was not a cave, but rather the entrance to some sort of mechanical megastructure. Dear God, who, or what, could have possibly constructed such a terrifying monument?
@@ -95,41 +95,22 @@ Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapp
 Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the palace. Whoever dwelled within had created a brutal defense. What were they so afraid of?
 
 (Derelict Palace)
-Decay had made its home in this place, noted as we passed encrusted tiles and shattered doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+Decay had flourished in this place, seen blooming as we passed filth-encrusted tiles and rotten doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
 (The Bathes)
 It amused me to think of what this place had been with running water, and all its clever little tricks coming to life. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture all the contraptions firing at once. Still, with such opulence, I had my doubts that bathing was the only thing taking place here.
 
-It amused me to think of what this place had looked like with running water. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture each of the clever little tricks coming to life. Still, such opulence suggested much more than bathing had been taking place here.
-
 (The Sprawling Tomb)
-Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. We found our reward in a putrid ooze that had flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
+Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. Our tenacity found its reward in a putrid ooze that had flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
 
 (The Library)
 No effort was made to hide my elation when we first entered the Library. The truth of what happened so long ago, contained in these ancient texts. We combed the building and took everything we could find, and headed home to begin our work.
 
-The smell of rot was so ingrained that it clung centuries after the people here vanished. Seats once meant for the devout found themselves infested with cruel, pertruding nails. Shackles, cages, and burnt remains resting on spent firewood.
+The smell of rot was so ingrained that it clung centuries after the people here vanished.
 
-Any pretense of godliness here had long since been extinguished. 
+Perversion had befallen this once site of worship. Simple chairs infested with cruel, pertruding nails. Human remains contorted upon spent firewood. Depictions of piety, lost to rage. I'd hesitate to call it hellish, since that would imply some pretense of divinity.
 
-Cages resting over spent firewood. Nails, cruel and forked, mounted into seats. 
-
-
-Nothing of the temple's outer disrepair prepared me for what I saw when I opened those doors. 
-
-Nothing of the disrepair on the outside of the temple prepared me for what we found inside.
-
-forked nails and cages over spent firewood
-
-Cages, placed over spent firewood. Seats, now mounted with vicious nails forking in all directions. 
-
-
-This was a place of torture.
-seats with pertruding nails, 
-
-stone stained by dry blood, the chains and rusted metal nailed to the seats. Bones.
-
-when I opened those doors.
+Any sense of godliness here had long since been extinguished.
 
 But again, we noticed the haunting red symbols, though fewer.
 
@@ -171,6 +152,12 @@ Of the Black Obelisk and Planetarium, both exist, and of the Derelict Palace and
 Of the Black Obelisk, the Profaned Temple, and the Derelict Palace, all exist.
 Of the Planetarium, the Profaned Temple, and the Fortified Palace, all exist.
 Of the Engine and Bathes, both exist, but the Automated Garden does not exist.
+
+King (simpler)
+----
+
+Queen (simpler)
+----
 
 Otherworldly Being (NEW)
 ----
@@ -672,8 +659,6 @@ A number of tortured aristocrats are consumed by the influence of the Obelisk, a
 
 Brainwashed aristocrats throw their wealth behind the inquisition.
 
-Alien worshippers began congregating at the Planetarium as their new temple.
-
 The King begins curtailing the violence, throwing the more violent of the Prophet's congregation into a large prison (which would later become the Harem).
 
 The aliens are horrified at the violence they've caused. They seek a means to undo it, but know very little about human psychology.
@@ -703,6 +688,8 @@ Not fully grasping the concept of human bathing (or ever seeing inside the Bathe
 The Automated Garden is created, with the Moss Obelisk at the center. Machinery is set up so the garden will be able to maintain itself.
 
 ---
+
+Alien worshippers began congregating at the Planetarium as their new temple.
 
 Reacting to the new problem of disease, the aliens take the Prophet into the Engine, in an attempt to cure him. They use another healthy human to compare, since they have very little knowledge of human biology.
 

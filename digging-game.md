@@ -95,10 +95,10 @@ Staring at the ceiling, I felt helpless. The cosmos chiseled above had been mapp
 Carefully, we navigated the labyrinth of worn traps and barbed walls that barricaded the perimeter of the palace. Whoever dwelled within had created a brutal defense. What were they so afraid of?
 
 (Derelict Palace)
-Decay had flourished in this place, seen blooming as we passed filth-encrusted tiles and rotten doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
+Decay had flourished in this place, seen as we passed filth-encrusted tiles and rotten doors. It was only after exploring that we found the grotesque, golden statues. Their cleanliness was an unsettling contrast to the agony they depicted.
 
 (The Bathes)
-It amused me to think of what this place had been with running water, and all its clever little tricks coming to life. Someone had taken engineering and made it art, and each room felt like a riddle, trying to picture all the contraptions firing at once. Still, with such opulence, I had my doubts that bathing was the only thing taking place here.
+It amused me to think of what this place had been with running water, and all its clever little tricks coming to life. Someone had made art of engineering, and each room felt like a riddle, trying to picture all the contraptions firing at once.
 
 (The Sprawling Tomb)
 Courage pushed us through those fetid tunnels; the smell alone let us know we were wandering into a graveyard. Our tenacity found its reward in a putrid ooze that had flooded the lower caverns, and fluidlogged corpses that had bubbled to the surface.
@@ -108,7 +108,9 @@ No effort was made to hide my elation when we first entered the Library. The tru
 
 The smell of rot was so ingrained that it clung centuries after the people here vanished.
 
-Perversion had befallen this once site of worship. Simple chairs infested with cruel, pertruding nails. Human remains contorted upon spent firewood. Depictions of piety, lost to rage. I'd hesitate to call it hellish, since that would imply some pretense of divinity.
+Perversion had befallen this once sacred ground. Simple chairs infested with cruel, pertruding nails. Human remains contorted upon spent firewood. Depictions of piety, lost to rage. 
+
+I'd hesitate to call it hellish, since that would imply some pretense of divinity.
 
 Any sense of godliness here had long since been extinguished.
 
